@@ -67,6 +67,14 @@ claude plugin test .
 claude --plugin-dir .
 ```
 
+## Contributing
+
+Issues and pull requests are welcome. For a larger change, please open an issue first to agree on the approach, and add a test with every fix.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+---
+
+Built and maintained by [Emilio Gappa](https://gappa.me) · [LinkedIn](https://www.linkedin.com/in/emiliogappa/)
